@@ -128,8 +128,8 @@ Updates ship through the same marketplace. Bump `version` in `.claude-plugin/plu
 
 ```
 .claude-plugin/       plugin.json (the plugin), marketplace.json (lets people install it) and the plugin icon
-.antigravity-plugin/  plugin.json for Antigravity
-assets/               editable source of the plugin icon
+.antigravity-plugin/  plugin.json and the Marketplace README for Antigravity
+assets/               editable source of the plugin icon, and its padded copy for Antigravity
 hooks/hooks.json      Claude Code's hooks; each runs scripts/run.sh <start|pause|stop|end>
 hooks.json            Antigravity's hooks; each runs scripts/antigravity.sh <start|pause|stop>
 skills/               /math-waiter:login, :profile, :on, :off, :default and :status, for both agents

@@ -7,7 +7,7 @@ The agent integration for Math Waiter, a math game at https://mathwaiter.tech th
 | Path | What | Guide |
 |---|---|---|
 | `.claude-plugin/plugin.json` | Plugin manifest (`name: math-waiter`, `version`) | this file |
-| `.antigravity-plugin/plugin.json` | Antigravity manifest; keep `version` and `description` in step with the Claude one. Its presence makes `agy plugin install` load the folder natively instead of converting the Claude plugin | this file |
+| `.antigravity-plugin/plugin.json` | Antigravity manifest; keep `version` and `description` in step with the Claude one. Its presence makes `agy plugin install` load the folder natively instead of converting the Claude plugin. `.antigravity-plugin/README.md` is the Antigravity Marketplace page; `assets/antigravity-logo.svg` is `icon-source.svg` with the 10% padding the Marketplace asks for | this file |
 | `.claude-plugin/marketplace.json` | Lets users install from this repo (`/plugin marketplace add SalvadorCorreia/math-waiter`) | this file |
 | `hooks/hooks.json` | `UserPromptSubmit` → start, `Notification` (`permission_prompt\|idle_prompt`) → pause, `Stop` and `StopFailure` → stop, `SessionEnd` → end; each runs `scripts/run.sh <action>` | this file |
 | `hooks.json` | Antigravity's hooks (it reads only this root file): `PreInvocation` → start, `PreToolUse` (`^ask_question$`) → pause, `Stop` → stop; each runs `scripts/antigravity.sh <action>`, or `scripts/windows/antigravity.ps1` where `cmd.exe` has no `sh` | [scripts/AGENTS.md](scripts/AGENTS.md) |

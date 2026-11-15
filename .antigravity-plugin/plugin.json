@@ -1,13 +1,24 @@
 {
   "name": "math-waiter",
   "displayName": "Math Waiter",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "A math game that opens while the Antigravity agent works, steps aside when it asks you something, and closes when it finishes.",
   "author": {
-    "name": "Salvador Correia"
+    "name": "Salvador Correia",
+    "url": "https://mathwaiter.tech"
   },
   "homepage": "https://mathwaiter.tech",
   "license": "MIT",
   "repository": "https://github.com/SalvadorCorreia/math-waiter",
-  "logo": "assets/icon-source.svg"
+  "logo": "assets/antigravity-logo.svg",
+  "suggestedPrompts": [
+    "/math-waiter:status",
+    "/math-waiter:login",
+    "/math-waiter:default off"
+  ],
+  "keywords": [
+    "game",
+    "math",
+    "hooks"
+  ]
 }

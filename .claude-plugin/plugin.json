@@ -1,7 +1,7 @@
 {
   "name": "math-waiter",
   "displayName": "Math Waiter",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "A math game that opens while Claude Code works, steps aside when Claude needs you, and closes when it finishes.",
   "author": {
     "name": "Salvador Correia"
@@ -9,5 +9,9 @@
   "homepage": "https://mathwaiter.tech",
   "license": "MIT",
   "repository": "https://github.com/SalvadorCorreia/math-waiter",
-  "keywords": ["game", "math", "hooks"]
+  "keywords": [
+    "game",
+    "math",
+    "hooks"
+  ]
 }
